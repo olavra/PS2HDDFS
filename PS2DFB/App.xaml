@@ -1,0 +1,26 @@
+<Application x:Class="PS2DFB.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ui:ThemesDictionary Theme="Dark"/>
+                <ui:ControlsDictionary/>
+            </ResourceDictionary.MergedDictionaries>
+
+            <!-- App accent/surface colours, reused across the UI and in code-behind -->
+            <SolidColorBrush x:Key="BgMain"     Color="#1B1B1B"/>
+            <SolidColorBrush x:Key="BgPanel"    Color="#232323"/>
+            <SolidColorBrush x:Key="BgHover"    Color="#2D2D30"/>
+            <SolidColorBrush x:Key="BgSelected" Color="#0A5A9C"/>
+            <SolidColorBrush x:Key="FgMain"     Color="#E6E6E6"/>
+            <SolidColorBrush x:Key="FgMuted"    Color="#9A9A9A"/>
+            <SolidColorBrush x:Key="FgAccent"   Color="#4CC2FF"/>
+            <SolidColorBrush x:Key="Border"     Color="#333337"/>
+            <SolidColorBrush x:Key="BgToolbar"  Color="#262629"/>
+            <SolidColorBrush x:Key="BgStatus"   Color="#0A5A9C"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
